@@ -7,8 +7,8 @@ MinecraftvsZombies2_City（MVZ2_City）是[痊愈加班费](https://space.bilibi
 
 和使用创游引擎 4.x制作的未重制版
 如需游玩可在[GitHub](https://github.com/jiabanfei1451/minecraftVSzombies2-CityGodot)下载预发布版源码游玩，目前仅有beta0.0.5标签拥有源代码压缩包
-
-|游戏引擎
+[开发者页](https://github.com/jiabanfei1451/minecraftVSzombies2-CityGodot/wiki/_开发者)
+|**游戏引擎**
 |-
 |重制版引擎：GODOT Engine
 |未重制版引擎：创游引擎 4.x
