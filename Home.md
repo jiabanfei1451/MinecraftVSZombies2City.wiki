@@ -1,4 +1,4 @@
-欢迎来到 Minecraft VS zombies 2 City Wiki
+### 欢迎来到 Minecraft VS zombies 2 City Wiki
 
 MinecraftvsZombies2_City（MVZ2_City）是[痊愈加班费](https://space.bilibili.com/3546884492757767)以MC大战僵尸2为蓝本并从零开始制作的 MVZ2 同人游戏
 
