@@ -13,3 +13,11 @@ MinecraftvsZombies2_City（MVZ2_City）是[痊愈加班费](https://space.bilibi
 |-
 |重制版引擎：GODOT Engine
 |未重制版引擎：创游引擎 4.x
+
+### 琐事
+
+该作者强调过City只是后缀，游戏内没有真正的City（城市）
+未重制版最新版本为0.3.0-KB001
+
+### 画廊
+暂时没有任何图片
