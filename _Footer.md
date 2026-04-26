@@ -1,1 +1,1 @@
-[Home](https://github.com/jiabanfei1451/minecraftVSzombies2-CityGodot/wiki/home) [投稿器械](器械/投稿器械)
+[Home](https://github.com/jiabanfei1451/minecraftVSzombies2-CityGodot/wiki/home) [投稿器械](器械#投稿器械)
